@@ -3039,7 +3039,7 @@ export class GLTFLoader implements IGLTFLoader {
 
     /**
      * Logs a message
-     * @param message The message to log
+     * @param message The message to log12
      */
     public log(message: string): void {
         this._parent._log(message);
